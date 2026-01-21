@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Belleza&display=swap');
+
+body {
+  font-family: 'Alegreya', serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Belleza', sans-serif;
+}
+
+.font-belleza {
+  font-family: 'Belleza', sans-serif;
+}
+
+.font-alegreya {
+  font-family: 'Alegreya', serif;
+}
+
+.btn-pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(33, 196, 93, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(33, 196, 93, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(33, 196, 93, 0);
+  }
+}
