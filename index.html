@@ -273,7 +273,7 @@
                 </div>
 
                 <div class="text-center">
-                    <a href="https://www.ggcheckout.com/checkout/v2/1wY76yRwTEPURamKYuwP"
+                    <a href="https://pagamento.dinamicascomfe.site/pay/4f9b8432-d2dd-4948-90a4-a8ff299cfd65"
                         class="btn-pulse block w-full bg-[rgb(33,196,93)] text-white font-bold text-2xl py-5 rounded-lg hover:bg-green-600 transition-colors shadow-lg">
                         QUERO O PLANO COMPLETO
                     </a>
@@ -499,14 +499,14 @@
 
             <!-- Buttons -->
             <div class="space-y-3">
-                <a href="https://www.ggcheckout.com/checkout/v2/1wY76yRwTEPURamKYuwP"
+                <a href="https://pagamento.dinamicascomfe.site/pay/cd1f69f2-6ea0-4d5f-a17e-b24bd2d294b5"
                     class="btn-pulse flex items-center justify-center w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-xl text-lg shadow-lg uppercase tracking-wide transition-all transform hover:scale-[1.02]">
                     Sim, quero com desconto!
                 </a>
-                <button id="btn-decline"
-                    class="w-full bg-white hover:bg-gray-50 text-gray-500 font-semibold py-3 rounded-xl border-2 border-gray-100 transition-colors text-sm uppercase">
+                <a href="https://pagamento.dinamicascomfe.site/pay/b441de15-9281-4e82-a191-f2c8bb34a71b" id="btn-decline"
+                    class="block text-center w-full bg-white hover:bg-gray-50 text-gray-500 font-semibold py-3 rounded-xl border-2 border-gray-100 transition-colors text-sm uppercase">
                     Não obrigado, quero o plano essencial
-                </button>
+                </a>
             </div>
         </div>
     </div>
@@ -539,7 +539,7 @@
 
         btnEssential.addEventListener('click', openModal);
         closeModal.addEventListener('click', closeModalFunc);
-        btnDecline.addEventListener('click', closeModalFunc); // Or redirect to essential checkout if link exists
+        // btnDecline.addEventListener('click', closeModalFunc); // Removed as it is now a direct link
         modalBackdrop.addEventListener('click', closeModalFunc);
 
         // Social Proof Notifications
